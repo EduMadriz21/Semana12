@@ -1,0 +1,14 @@
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\RepasoArbol.exe.config
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\RepasoArbol.exe
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\RepasoArbol.pdb
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\MetroFramework.Design.dll
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\MetroFramework.dll
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\bin\Debug\MetroFramework.Fonts.dll
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.csproj.AssemblyReference.cache
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.Form1.resources
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.Properties.Resources.resources
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.csproj.GenerateResource.cache
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.csproj.CoreCompileInputs.cache
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoAr.2C5C81EC.Up2Date
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.exe
+C:\Users\labc113\Desktop\Semana12\RepasoArbol\RepasoArbol\obj\Debug\RepasoArbol.pdb
